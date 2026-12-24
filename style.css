@@ -283,7 +283,7 @@ video {
   position: relative;
   width: 100%;
   min-height: 100dvh;
-  background: linear-gradient(135deg, rgba(10, 25, 47, 0.82) 0%, rgba(15, 23, 42, 0.70) 100%),
+  background: linear-gradient(90deg, rgba(10, 25, 47, 0.97) 0%, rgba(10, 25, 47, 0.93) 55%, rgba(10, 25, 47, 0.78) 100%),
     url('./assets/imgs/caminhao\ perfil.jpg') center/cover no-repeat;
   display: flex;
   flex-direction: column;
@@ -318,7 +318,7 @@ video {
 }
 
 .logo-accent {
-  color: #2563eb;
+  color: #60a5fa;
   /* Azul Tecnológico / Logística */
 }
 
@@ -377,7 +377,7 @@ video {
   padding: 6px 14px;
   background: rgba(37, 99, 235, 0.2);
   border: 1px solid rgba(37, 99, 235, 0.4);
-  color: #60a5fa;
+  color: #bfdbfe;
   border-radius: 20px;
   font-size: 0.85rem;
   font-weight: 600;
@@ -386,6 +386,7 @@ video {
 }
 
 .hero-title {
+  color: #ffffff;
   font-size: 3.25rem;
   font-weight: 800;
   line-height: 1.15;
@@ -394,7 +395,7 @@ video {
 }
 
 .hero-title .highlight {
-  background: linear-gradient(90deg, #60a5fa 0%, #3b82f6 100%);
+  background: linear-gradient(90deg, #bfdbfe 0%, #7db8fd 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -402,7 +403,7 @@ video {
 .hero-description {
   font-size: 1.15rem;
   line-height: 1.6;
-  color: #94a3b8;
+  color: #e2e8f0;
   margin-bottom: 36px;
 }
 
@@ -471,7 +472,7 @@ video {
 
 .badge-item span {
   font-size: 0.85rem;
-  color: #64748b;
+  color: #cbd5e1;
 }
 
 .badge-divider {
