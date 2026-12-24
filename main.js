@@ -132,8 +132,8 @@ document.addEventListener("DOMContentLoaded", () => {
             const nome = document.getElementById("nome").value;
             const telefone = document.getElementById("telefone").value;
             const tipoServico = document.getElementById("tipoServico").value;
-            const origem = document.getElementById("origem").value;
-            const destino = document.getElementById("destino").value;
+            const origem = document.getElementById("origemCompleta").value;
+            const destino = document.getElementById("destinoCompleta").value;
             const mensagem = document.getElementById("mensagem").value;
 
             // Monta a mensagem para enviar direto no WhatsApp do cliente
@@ -145,7 +145,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 `*Destino:* ${encodeURIComponent(destino)}%0A` +
                 `*Detalhes:* ${encodeURIComponent(mensagem || "Nenhum")}`;
 
-            const numeroEmpresa = "5500000000000"; // Substitua pelo número real do cliente
+            const numeroEmpresa = "5532991985793";
             window.open(`https://wa.me/${numeroEmpresa}?text=${textoWhatsApp}`, "_blank");
         });
     }
